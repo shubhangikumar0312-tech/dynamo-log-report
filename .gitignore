@@ -1,0 +1,12 @@
+# Harbor run outputs
+jobs/
+dist.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# OS
+.DS_Store
